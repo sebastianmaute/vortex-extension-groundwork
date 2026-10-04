@@ -1,0 +1,420 @@
+{
+  "probeVersion": "0.0.1",
+  "loadedAt": "2026-10-04T08:50:23.282Z",
+  "initCalls": [
+    {
+      "t": "2026-10-04T08:50:23.282Z",
+      "processType": "renderer",
+      "pid": 7896
+    }
+  ],
+  "sections": {
+    "require": {
+      "unscoped": "object",
+      "scoped": "object",
+      "sameObject": true
+    },
+    "contextDuringInit": {
+      "registerGame": "function",
+      "registerInstaller": "function",
+      "registerModType": "function",
+      "registerLoadOrder": "function",
+      "registerHealthCheck": "function",
+      "registerMerge": "function",
+      "requireVersion": "function",
+      "requireExtension": "function",
+      "once": "function",
+      "onceMain": "function",
+      "optional": "object"
+    },
+    "util": {
+      "declareInstallers": "function",
+      "makeInstallerFromSpec": "function",
+      "compileStopPatterns": "function",
+      "normalizeStoreQuery": "function",
+      "GameStoreHelper": "object",
+      "SevenZip": "function",
+      "opn": "function",
+      "UserCanceled": "function",
+      "ProcessCanceled": "function",
+      "DataInvalid": "function",
+      "getSafe": "function",
+      "renderModName": "function",
+      "topLevel": [
+        "ActionContextMenu",
+        "ActionDropdown",
+        "Advanced",
+        "Banner",
+        "ComponentEx",
+        "ContextMenu",
+        "DNDContainer",
+        "Dashlet",
+        "DraggableList",
+        "Dropdown",
+        "DropdownButton",
+        "Dropzone",
+        "EmptyPlaceholder",
+        "ErrorBoundary",
+        "FlexLayout",
+        "FormCheckboxItem",
+        "FormFeedback",
+        "FormInput",
+        "FormPathItem",
+        "FormTextItem",
+        "Icon",
+        "IconBar",
+        "Image",
+        "LoadOrderIndexInput",
+        "MainContext",
+        "MainPage",
+        "Modal",
+        "More",
+        "OptionsFilter",
+        "Overlay",
+        "OverlayTrigger",
+        "PortalMenu",
+        "ProgressBar",
+        "Promise",
+        "PureComponentEx",
+        "RadialProgress",
+        "SelectUpDown",
+        "Spinner",
+        "Steps",
+        "Table",
+        "TableDateTimeFilter",
+        "TableNumericFilter",
+        "TableTextFilter",
+        "Timer",
+        "Toggle",
+        "ToolIcon",
+        "ToolbarIcon",
+        "TriStateCheckbox",
+        "Usage",
+        "VisibilityProxy",
+        "VortexError",
+        "Webview",
+        "ZoomableImage",
+        "actions",
+        "fs",
+        "log",
+        "makeGetSelection",
+        "selectors",
+        "tooltip",
+        "types",
+        "util"
+      ]
+    },
+    "runtime": {
+      "appVersion": "2.7.2",
+      "processType": "renderer",
+      "versions": {
+        "electron": "43.0.0",
+        "node": "24.17.0",
+        "chrome": "150.0.7871.46"
+      },
+      "apiExt": [
+        "addLoadOrderPage",
+        "addToHistory",
+        "awaitDotnetAssert",
+        "awaitModsDeployment",
+        "awaitNextPhaseDeployment",
+        "awaitProfileSwitch",
+        "bepinexAddGame",
+        "dismissOverlay",
+        "ensureLoggedIn",
+        "getActiveCollectionInstallSession",
+        "getNexusGames",
+        "getOverlayComponent",
+        "isBlueprintPlugin",
+        "lootSortAsync",
+        "nexusCheckModsVersion",
+        "nexusDownload",
+        "nexusDownloadUpdate",
+        "nexusEndorseDirect",
+        "nexusEndorseMod",
+        "nexusGetCollection",
+        "nexusGetCollectionRevision",
+        "nexusGetCollections",
+        "nexusGetLatestMods",
+        "nexusGetModEndorsementCounts",
+        "nexusGetModFiles",
+        "nexusGetModInfo",
+        "nexusGetModRequirements",
+        "nexusGetMyCollections",
+        "nexusGetPreferences",
+        "nexusGetTrendingMods",
+        "nexusGetUserKeyData",
+        "nexusModFileContents",
+        "nexusModUpdate",
+        "nexusOpenCollectionPage",
+        "nexusOpenModPage",
+        "nexusRateCollectionRevision",
+        "nexusRequestNexusLogin",
+        "nexusRequestOwnIssues",
+        "nexusResolveCollectionUrl",
+        "nexusRetrieveCategoryList",
+        "nexusSearchCollections",
+        "nexusSubmitCollection",
+        "nexusSubmitFeedback",
+        "pauseDownload",
+        "qbmsExtract",
+        "qbmsList",
+        "qbmsRegisterGame",
+        "qbmsReimport",
+        "qbmsWrite",
+        "registerOverlayComponent",
+        "removeDownload",
+        "resumeDownload",
+        "showHistory",
+        "showOverlay",
+        "startDownload",
+        "ummAddGame",
+        "unmanageGame",
+        "withSuppressedTests"
+      ],
+      "apiFunctions": [
+        "addMetaServer",
+        "awaitUI",
+        "clearStylesheet",
+        "closeDialog",
+        "deregisterProtocol",
+        "dismissAllNotifications",
+        "dismissNotification",
+        "emitAndAwait",
+        "genMd5Hash",
+        "getI18n",
+        "getLoadedExtensions",
+        "getPath",
+        "getState",
+        "highlightControl",
+        "isOutdated",
+        "laterT",
+        "locale",
+        "lookupModMeta",
+        "lookupModReference",
+        "onAsync",
+        "onStateChange",
+        "openArchive",
+        "registerProtocol",
+        "registerRepositoryLookup",
+        "runExecutable",
+        "saveFile",
+        "saveModMeta",
+        "selectDir",
+        "selectExecutable",
+        "selectFile",
+        "sendNotification",
+        "setStylesheet",
+        "showDialog",
+        "showErrorNotification",
+        "suppressNotification",
+        "translate",
+        "withPrePost"
+      ]
+    },
+    "stores": {
+      "stores": [
+        {
+          "id": "gog",
+          "name": "GOG",
+          "priority": 15
+        },
+        {
+          "id": "steam",
+          "name": "Steam",
+          "priority": 40
+        },
+        {
+          "id": "origin",
+          "name": "Origin",
+          "priority": 50
+        },
+        {
+          "id": "uplay",
+          "name": "Uplay",
+          "priority": 55
+        },
+        {
+          "id": "epic",
+          "name": "Epic Games Launcher",
+          "priority": 60
+        },
+        {
+          "id": "xbox",
+          "name": "Xbox",
+          "priority": 105
+        }
+      ],
+      "gameStoreHelperReturnsBluebird": true
+    },
+    "installTest": {
+      "startedAt": "2026-10-04T08:51:49.488Z",
+      "installs": {
+        "probe-default.zip": {
+          "modId": "probe-default"
+        },
+        "probe-registered.zip": {
+          "modId": "probe-registered"
+        },
+        "probe-unregistered.zip": {
+          "modId": "probe-unregistered"
+        },
+        "probe-order.zip": {
+          "modId": "probe-order"
+        }
+      },
+      "fakeGameFilesBefore": [
+        "probe-game.exe"
+      ],
+      "deployError": null,
+      "mods": [
+        {
+          "id": "probe-default",
+          "type": "",
+          "enabled": true,
+          "installationPath": "probe-default"
+        },
+        {
+          "id": "probe-registered",
+          "type": "probe-registered",
+          "enabled": true,
+          "installationPath": "probe-registered"
+        },
+        {
+          "id": "probe-unregistered",
+          "type": "probe-unregistered",
+          "enabled": true,
+          "installationPath": "probe-unregistered"
+        },
+        {
+          "id": "probe-order",
+          "type": "",
+          "enabled": true,
+          "installationPath": "probe-order"
+        }
+      ],
+      "fakeGameFilesAfter": [
+        "Mods\\default.txt",
+        "Mods\\order-winner-probe-order-30.txt",
+        "Mods\\vortex.deployment.json",
+        "probe-game.exe",
+        "registered\\registered.txt",
+        "registered\\vortex.deployment.probe-registered.json"
+      ],
+      "expectations": {
+        "default.txt in Mods/": true,
+        "registered.txt in registered/": true,
+        "unregistered.txt deployed anywhere": false,
+        "order winner": [
+          "Mods\\order-winner-probe-order-30.txt"
+        ]
+      },
+      "finishedAt": "2026-10-04T08:51:52.554Z"
+    }
+  },
+  "installerCalls": [
+    {
+      "t": 1791103909819,
+      "installerId": "probe-order-30",
+      "phase": "test",
+      "gameId": "vortexprobe",
+      "files": [
+        "default.txt"
+      ]
+    },
+    {
+      "t": 1791103909820,
+      "installerId": "probe-marker-35",
+      "phase": "test",
+      "gameId": "vortexprobe",
+      "files": [
+        "default.txt"
+      ]
+    },
+    {
+      "t": 1791103909820,
+      "installerId": "probe-marker-35",
+      "phase": "install",
+      "gameId": "vortexprobe",
+      "files": [
+        "default.txt"
+      ]
+    },
+    {
+      "t": 1791103910114,
+      "installerId": "probe-order-30",
+      "phase": "test",
+      "gameId": "vortexprobe",
+      "files": [
+        "registered.txt"
+      ]
+    },
+    {
+      "t": 1791103910114,
+      "installerId": "probe-marker-35",
+      "phase": "test",
+      "gameId": "vortexprobe",
+      "files": [
+        "registered.txt"
+      ]
+    },
+    {
+      "t": 1791103910115,
+      "installerId": "probe-marker-35",
+      "phase": "install",
+      "gameId": "vortexprobe",
+      "files": [
+        "registered.txt"
+      ]
+    },
+    {
+      "t": 1791103910370,
+      "installerId": "probe-order-30",
+      "phase": "test",
+      "gameId": "vortexprobe",
+      "files": [
+        "unregistered.txt"
+      ]
+    },
+    {
+      "t": 1791103910371,
+      "installerId": "probe-marker-35",
+      "phase": "test",
+      "gameId": "vortexprobe",
+      "files": [
+        "unregistered.txt"
+      ]
+    },
+    {
+      "t": 1791103910371,
+      "installerId": "probe-marker-35",
+      "phase": "install",
+      "gameId": "vortexprobe",
+      "files": [
+        "unregistered.txt"
+      ]
+    },
+    {
+      "t": 1791103910624,
+      "installerId": "probe-order-30",
+      "phase": "test",
+      "gameId": "vortexprobe",
+      "files": [
+        "order-test.txt"
+      ]
+    },
+    {
+      "t": 1791103910625,
+      "installerId": "probe-order-30",
+      "phase": "install",
+      "gameId": "vortexprobe",
+      "files": [
+        "order-test.txt"
+      ]
+    }
+  ],
+  "lastGamemodeActivated": {
+    "gameId": "vortexprobe",
+    "t": "2026-10-04T08:51:06.612Z"
+  }
+}

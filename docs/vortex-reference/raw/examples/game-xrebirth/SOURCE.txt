@@ -1,0 +1,2 @@
+Source: https://github.com/Nexus-Mods/Vortex/tree/826298d/extensions/games/game-xrebirth (verbatim copy, fetched 2026-10-04). Reference implementation of util.declareInstallers + registerHealthCheck + queryArgs. NOTE: its spec modType ids are never passed to registerModType (see 04-installers-and-mod-types.md).
+NOTE: src/index.ts is the built entry (build.mjs → dist/index.cjs); src/index.js is a stale legacy leftover in the repo.

@@ -1,0 +1,17 @@
+# Source: https://github.com/Nexus-Mods/Vortex/blob/826298d/src/renderer/src/extensions + extensions/ (commit 826298d, 2026-10-03; fetched 2026-10-04) | registerInstaller priorities of core installers
+src/renderer/src/extensions/installer_fomod_native/index.ts:15:  context.registerInstaller(
+src/renderer/src/extensions/installer_fomod_native/index.ts-16-    /*id:*/ `fomod`,
+src/renderer/src/extensions/installer_fomod_native/index.ts-17-    /*priority:*/ 10,
+--
+src/renderer/src/extensions/installer_fomod_native/index.ts:52:  context.registerInstaller(
+src/renderer/src/extensions/installer_fomod_native/index.ts-53-    /*id:*/ `fomod`,
+src/renderer/src/extensions/installer_fomod_native/index.ts-54-    /*priority:*/ 100,
+--
+src/renderer/src/extensions/installer_fomod_ipc/index.ts:23:  context.registerInstaller(
+src/renderer/src/extensions/installer_fomod_ipc/index.ts-24-    /*id:*/ `fomod`,
+src/renderer/src/extensions/installer_fomod_ipc/index.ts-25-    /*priority:*/ 20,
+src/renderer/src/extensions/mod_management/index.ts:2305:registerInstaller("fallback", 1000
+extensions/modtype-dazip/src/index.ts:181:registerInstaller("dazipOuter", 15
+extensions/modtype-dazip/src/index.ts:182:registerInstaller("dazipInner", 15
+extensions/modtype-enb/src/index.ts:103:registerInstaller('enb', 50
+extensions/modtype-gedosato/src/index.ts:100:registerInstaller("gedosato", 50

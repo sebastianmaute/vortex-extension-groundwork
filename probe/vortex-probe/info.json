@@ -1,0 +1,6 @@
+{
+  "name": "Vortex Probe (dev test)",
+  "author": "nivalis-nights",
+  "version": "0.0.1",
+  "description": "Throwaway diagnostics extension: logs API facts and tests mod-type deployment against a fake sandbox game. Safe to delete."
+}

@@ -1,0 +1,13 @@
+# Source: https://github.com/Nexus-Mods/Vortex/blob/826298d/src/renderer/src/util/*.ts (commit 826298d, 2026-10-03; fetched 2026-10-04) | grep of STORE_ID/STORE_PRIORITY
+src/renderer/src/util/Steam.ts:24:const STORE_ID = "steam";
+src/renderer/src/util/Steam.ts:27:const STORE_PRIORITY = 40;
+src/renderer/src/util/GOGLauncher.ts:16:const STORE_ID = "gog";
+src/renderer/src/util/GOGLauncher.ts:18:const STORE_PRIORITY = 15;
+src/renderer/src/util/EpicGamesLauncher.ts:19:const STORE_ID = "epic";
+src/renderer/src/util/EpicGamesLauncher.ts:21:const STORE_PRIORITY = 60;
+src/renderer/src/util/OriginStore.ts:17:const STORE_ID = "origin";
+src/renderer/src/util/OriginStore.ts:19:const STORE_PRIORITY = 50;
+src/renderer/src/util/UplayStore.ts:14:const STORE_ID = "uplay";
+src/renderer/src/util/UplayStore.ts:16:const STORE_PRIORITY = 55;
+src/renderer/src/util/xbox/common.ts:2:export const STORE_ID: string = "xbox";
+src/renderer/src/util/xbox/common.ts:5:export const STORE_PRIORITY: number = 105;

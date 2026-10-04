@@ -1,0 +1,16 @@
+# Local session memory (Claude Code "remember" plugin)
+.remember/
+
+# Probe run output — the curated copy lives in docs/vortex-reference/raw/probe/
+probe/results/
+
+# Files Vortex deploys into the sandbox game during a probe run (hardlinks + manifests)
+probe/fake-game/*
+!probe/fake-game/probe-game.exe
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+node_modules/
