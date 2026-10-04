@@ -3,6 +3,9 @@
 Research and tooling for building a [Vortex](https://www.nexusmods.com/about/vortex/) (Nexus Mods) game extension,
 assembled before writing the extension itself. Game-agnostic: reusable for any game.
 
+It was used to build the [Nivalis Nights Vortex extension](https://github.com/sebastianmaute/vortex-nivalisnights)
+([Nexus Mods](https://www.nexusmods.com/site/mods/2413)).
+
 ## What's here
 
 | Path | Contents |
@@ -36,6 +39,8 @@ the reference README.
 See [`probe/README.md`](probe/README.md). Note: `probe/vortex-probe/index.js` hard-codes
 `PROBE_ROOT = C:\Claude\nivalis-nights\probe` — adjust it if you clone elsewhere.
 
-## Licensing / third-party content
+## License
 
-See [NOTICE.md](NOTICE.md). Third-party material kept here is GPL-3.0; the unlicensed wiki is referenced by link only.
+Original content: [EUPL-1.2](LICENSE) © 2026 Sebastian Maute. The verbatim Vortex excerpts under
+`docs/vortex-reference/raw/` stay under GPL-3.0, and the Vortex wiki is linked rather than copied — see
+[NOTICE.md](NOTICE.md).
